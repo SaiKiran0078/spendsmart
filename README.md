@@ -31,7 +31,7 @@ A full-stack personal finance web app built with **FastAPI, SQLAlchemy and vanil
 
 - [✨ Overview](#-overview)
 - [🆕 What's New in v2](#-whats-new-in-v2)
-- [📸 Screenshots](#-screenshots)
+- [📸 Screenshots](#-application-screenshots)
 - [🌟 Features](#-features)
 - [🛠️ Technology Stack](#️-technology-stack)
 - [🏗️ Architecture](#️-architecture)
